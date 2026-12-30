@@ -1,0 +1,19 @@
+/StepTests
+~$*.SLDPRT
+~$*.SLDASM
+# SolidWorks temporary files
+*.swp
+*.swo
+*.s~ 
+*.tmp
+
+# Backup files
+*.bak
+*.old
+
+# Lock files
+~$*
+
+# Windows
+Thumbs.db
+Desktop.ini
